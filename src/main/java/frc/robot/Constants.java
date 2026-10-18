@@ -24,7 +24,7 @@ public class Constants {
 
   //FOR THIS ONE: MANUALLY IMPLEMENT NEW LIMITS IN MODULEIOTALONFX
   public static final CurrentLimitsConfigs DRIVE_CURRENT_LIMITS = new CurrentLimitsConfigs() 
-    .withSupplyCurrentLimit(70)
+    .withSupplyCurrentLimit(45)
     .withSupplyCurrentLowerLimit(37)
     .withSupplyCurrentLowerTime(1)
     .withSupplyCurrentLimitEnable(true); // TODO: why did this need to be on
